@@ -1,0 +1,28 @@
+node_modules/
+.env
+client/build/
+
+# Environment files
+.env.*
+!.env.example
+!**/.env.example
+
+# Dependencies
+node_modules/
+
+# Build files
+client/build/
+client/dist/
+server/build/
+server/dist/
+
+# Logs
+*.log
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
